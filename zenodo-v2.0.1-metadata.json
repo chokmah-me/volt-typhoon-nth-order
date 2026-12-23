@@ -1,0 +1,67 @@
+{
+  "snapshot_note": "Bibliographic snapshot of the published Zenodo record retrieved 2026-12-23 from https://zenodo.org/api/records/19739954. Not a new deposit payload. Download stats are omitted. Typos in metadata.method are copied as deposited.",
+  "id": 19739954,
+  "conceptrecid": "19664747",
+  "doi": "10.5281/zenodo.19739954",
+  "conceptdoi": "10.5281/zenodo.19664747",
+  "publication_date": "2026-04-24",
+  "status": "published",
+  "version_is_last": true,
+  "access_right": "open",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "title": "Volt Typhoon as Operational Realization of the nth-Order Bleeding Thesis",
+  "creators": [
+    {
+      "name": "Bilar, Daniyel Yaacov",
+      "affiliation": "Chokmah LLC",
+      "orcid": "0000-0002-9040-6914"
+    }
+  ],
+  "language": "eng",
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "keywords": [
+    "n-th order attacks",
+    "Volt Typhoon",
+    "PRC cyber operations",
+    "critical infrastructure",
+    "Highly Optimized Tolerance",
+    "HOT",
+    "PLA doctrine",
+    "shashoujian",
+    "AA24-038A",
+    "Guam",
+    "hardened aircraft shelters",
+    "Assassin's Mace",
+    "prepositioning",
+    "KV botnet"
+  ],
+  "description": "<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">In 2009, <em>On nth Order Attacks</em> (NATO CCDCOE, <em>Responses to Cyber Terrorism</em>) predicted that PLA <em>shashoujian</em> logic, read through the Highly Optimized Tolerance lens, would produce an operational signature in which state adversaries target the mission-sustaining ancillary systems of advanced computerized societies, rather than end systems, and do so through tradecraft that exploits defender assumptions rather than defender code. The chapter framed this as an nth-order <em>bleeding</em> strategy: forced economic exhaustion of the defender via over-defense of every similar potential target.</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">This short paper reads the February 2024 joint advisory AA24-038A (CISA/FBI/NSA), the January 2024 DOJ disclosure of the KV Botnet disruption, and FBI Director Wray's January 2024 congressional testimony against the 2009 predictions. Three features of the public record align precisely: strategic rather than tactical targeting (prepositioning as placement of optionality), a near-identical critical-infrastructure sector set (communications, energy, transportation, water), and living-off-the-land tradecraft as a textbook HOT failure mode at the defender's detection layer. The paper then records honestly where the 2009 framework was silent or incomplete: five-year dwell times, specific Windows-utility tool inventories, and the SOHO-router concealment substrate. A closing observation draws the parallel HOT failure mode from the kinetic side of the same Pacific theater: two decades of U.S. underinvestment in hardened aircraft shelters at Andersen AFB, against China's construction of over 400 such shelters in the past decade.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "10.3233/978-1-60750-060-5-262",
+      "relation": "continues",
+      "resource_type": "publication-conferencepaper",
+      "scheme": "doi"
+    }
+  ],
+  "dates": [
+    {
+      "type": "available"
+    }
+  ],
+  "communities": [],
+  "method": "<h2 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">AI Utilization Statement</h2>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">The author used two AI systems during preparation of this paper. Kimi 2.5 Thinking (Moonshot AI) was used with the author's proprietary Temporal Crucible toolkit as first pass value assessement of the 2009 n-th order fraemwork. Claude (Anthropic, Opus 4.7) served as an editorial and structural interlocutor: reviewing the draft against the 2009 source chapter and the 2024 public-record documents, flagging unsupported claims, catching a timescale error in the Guam comparison, and verifying dates and figures against primary sources, as well as for adversarial reasoning passes against the argument's load-bearing claims.&nbsp;</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">All factual claims, source selections, argumentative structure, and final wording are the author's. AI tools were used for review, pressure-testing, and verification, not for generation of substantive argument. Any errors are the author's alone.</p>",
+  "files": [
+    {
+      "key": "dyb-2026j-volt-typhoon-nth-order-v2.0.1.pdf",
+      "size": 144385,
+      "checksum": "md5:af5e319e343d60a30f0fffabc65a09c9"
+    }
+  ]
+}
