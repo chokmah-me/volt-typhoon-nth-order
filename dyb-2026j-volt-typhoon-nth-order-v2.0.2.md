@@ -6,7 +6,7 @@ by **Daniyel Yaacov Bilar**, Chokmah LLC, chokmah-dyb@pm.me
 
 <p class="hebrew-date" dir="rtl" lang="he">י״ג בְּטֵבֵת תשפ״ז</p>
 
-Draft v2.0.2, 23 December 2026. Not deposited. The version of record remains https://doi.org/10.5281/zenodo.19739954 (24 April 2026).
+v2.0.2, 23 December 2026. Version DOI https://doi.org/10.5281/zenodo.25577545. Concept DOI https://doi.org/10.5281/zenodo.19664747. Supersedes https://doi.org/10.5281/zenodo.19739954 (24 April 2026).
 
 
 ## 1. The 2009 Prediction
@@ -95,9 +95,7 @@ Passive base hardening is a low-visibility investment against a rare, high-conse
 
 ## AI Utilization Statement
 
-Grok drafted the v2.0.2 revisions in Sections 1, 2.1, 2.2, 2.3, 3, 4, 4.1, 4.2, and 5, including the Section 1 limit on the *shashoujian* reading, the Silent Train zero-day split, and the shelter counts. Grok checked the public sources for references 3, 5, and 8 to 13. Quotations carried forward from the 24 April 2026 text were not rewritten. Substantive claims, cuts, and the decision to leave the version of record in place were the author's to make. No AI system is a co-author.
-
-Affiliation: Chokmah LLC. Contact: chokmah-dyb@pm.me.
+Grok 4.7 drafted the v2.0.2 revisions in Sections 1, 2.1, 2.2, 2.3, 3, 4, 4.1, 4.2, and 5, including the Section 1 limit on the *shashoujian* reading, the Silent Train zero-day split, and the shelter counts. Grok checked the public sources for references 3, 5, and 8 to 13. Quotations carried forward from the 24 April 2026 text were not rewritten. Substantive claims, cuts, and the decision to leave the version of record in place were the author's to make. 
 
 ## References
 

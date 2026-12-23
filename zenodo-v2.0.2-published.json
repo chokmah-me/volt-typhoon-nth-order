@@ -1,0 +1,192 @@
+{
+  "created": "2026-12-23T18:33:44.157553+00:00",
+  "modified": "2026-12-23T18:33:44.593243+00:00",
+  "id": 25577545,
+  "conceptrecid": "19664747",
+  "doi": "10.5281/zenodo.25577545",
+  "conceptdoi": "10.5281/zenodo.19664747",
+  "doi_url": "https://doi.org/10.5281/zenodo.25577545",
+  "metadata": {
+    "title": "Volt Typhoon as Operational Realization of the nth-Order Bleeding Thesis",
+    "doi": "10.5281/zenodo.25577545",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>1. Artifact claim.</strong> This deposit is the v2.0.2 preprint PDF of <em>Volt Typhoon as Operational Realization of the nth-Order Bleeding Thesis</em>. It reads the public record on Volt Typhoon against the 2009 nth-order bleeding thesis. Prefer concept DOI <a href=\"https://doi.org/10.5281/zenodo.19664747\">10.5281/zenodo.19664747</a> for the always-latest PDF. This record pins v2.0.2 at <a href=\"https://doi.org/10.5281/zenodo.25577545\">10.5281/zenodo.25577545</a>.</p><p><strong>2. Problem / scientific context.</strong> In 2009, <em>On nth Order Attacks</em> (NATO CCDCOE / IOS Press, DOI <a href=\"https://doi.org/10.3233/978-1-60750-060-5-262\">10.3233/978-1-60750-060-5-262</a>) argued that nth-order cyber operations target mission-sustaining ancillary systems, and that the strategic payoff is bleeding: forced economic exhaustion from having to harden every similar target. The chapter read PLA <em>shashoujian</em> (Assassin's Mace) doctrine through Highly Optimized Tolerance: attacks work by violating the assumptions defenders already optimized for. This paper asks what of that prediction the public Volt Typhoon record supports, and what it does not.</p><p><strong>3. Contents.</strong> One PDF, <code>dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf</code>. Sections: (1) the 2009 prediction; (2) Volt Typhoon as operational realization, covering strategic targeting, target class, and living off the land; (3) a self-assessment of what the 2009 chapter got right and what it left incomplete; (4) later public record, including Silent Train and fast16 as an earlier layer; (5) concluding observation on the still-open bleeding claim and the shelter parallel. Thirteen references. CC BY 4.0.</p><p><strong>4. What changed since v2.0.1.</strong> v2.0.1 is <a href=\"https://doi.org/10.5281/zenodo.19739954\">10.5281/zenodo.19739954</a> (24 April 2026). v2.0.2 no longer says the 2009 prediction, including economic bleeding, has been empirically realized. Public reporting shows targeting, dwell, and tradecraft. Forced-over-defense cost is unmeasured. A rival reading is named: ordinary Taiwan-contingency logistics disruption. Water in place of finance does not break the ancillary-set claim. The <em>shashoujian</em> reading is limited to a shared preference for ancillary targets. The sources used here do not show a shared tolerance for open economic exhaustion. Later reporting sits in its own Section 4, outside the self-assessment. Silent Train is four confirmed zero-day campaigns (Versa Director CVE-2024-39717; N-able N-central CVE-2025-8875 and CVE-2025-8876 as one campaign; Cisco Catalyst SD-WAN CVE-2026-20127; VeloCloud Orchestrator CVE-2026-16812) plus Quest KACE as a likely zero-day at moderate confidence. Activity was already seen in November 2023, before the KV botnet disruption, and increased afterward. Wray is quoted from the 31 January 2024 opening statement as prepared for delivery. Shelter counts from 15 January 2025 are kept separate from the preliminary 8 May 2024 letter. The Andersen $289 million line is a search bound through 23 December 2026, not an appropriation finding. fast16 (DOI <a href=\"https://doi.org/10.5281/zenodo.20010246\">10.5281/zenodo.20010246</a>) is an earlier design-validation layer, not evidence that one campaign ran the other.</p><p><strong>5. Relation to other records.</strong> Continues the 2009 chapter <a href=\"https://doi.org/10.3233/978-1-60750-060-5-262\">10.3233/978-1-60750-060-5-262</a>. This version is a new version of <a href=\"https://doi.org/10.5281/zenodo.19739954\">10.5281/zenodo.19739954</a> under concept <a href=\"https://doi.org/10.5281/zenodo.19664747\">10.5281/zenodo.19664747</a>. It cites fast16 <a href=\"https://doi.org/10.5281/zenodo.20010246\">10.5281/zenodo.20010246</a> (concept <a href=\"https://doi.org/10.5281/zenodo.19901496\">10.5281/zenodo.19901496</a>). Catalog landing: <a href=\"https://chokmah.me/research/volt-typhoon-as-operational-realization-of-the-nth-order-ble-19739954/\">chokmah.me</a>. No OSF identifier. The working repository is private and is not a public supplement.</p><p><strong>6. Limitations / non-claims.</strong> Economic exhaustion is unmeasured. The paper does not show that operators adopted al-Qaeda bleeding doctrine, and it does not show a shared tolerance for open economic exhaustion. Pre-positioning is not traditional espionage and is not sabotage. AA25-239A is not treated as the agencies' adoption of the name Salt Typhoon. The agencies say the activity partially overlaps industry reporting under that name and others. The 23 December 2026 check did not find a primary source showing that the Andersen authorization had been released. That sentence is a search bound. It does not establish whether the funds were appropriated. Ellsworth B-21 shelters are not in the Guam count. The author is grading his own 2009 prediction. An outside check against other intrusion sets is still open. The Lumen Silent Train post showed no byline date when read on 23 December 2026. Help Net Security, 29 October 2026, is the dated public summary.</p><p><strong>7. This version (v2.0.2, 23 December 2026).</strong> Hebrew date י״ג בְּטֵבֵת תשפ״ז. File <code>dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf</code>. License CC BY 4.0. Version DOI <a href=\"https://doi.org/10.5281/zenodo.25577545\">10.5281/zenodo.25577545</a>.</p><p><strong>8. Citation.</strong> Prefer concept DOI 10.5281/zenodo.19664747. Pin this PDF with 10.5281/zenodo.25577545. The 24 April 2026 PDF remains citable as 10.5281/zenodo.19739954 and is superseded for latest.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Bilar, Daniyel Yaacov",
+        "affiliation": "Chokmah LLC",
+        "orcid": "0000-0002-9040-6914"
+      }
+    ],
+    "keywords": [
+      "n-th order attacks",
+      "nth-order bleeding",
+      "Volt Typhoon",
+      "PRC cyber operations",
+      "critical infrastructure",
+      "Highly Optimized Tolerance",
+      "HOT",
+      "PLA doctrine",
+      "shashoujian",
+      "Assassin's Mace",
+      "AA24-038A",
+      "prepositioning",
+      "living off the land",
+      "KV botnet",
+      "Silent Train",
+      "zero-day",
+      "SD-WAN",
+      "control plane",
+      "Guam",
+      "Andersen Air Force Base",
+      "hardened aircraft shelters",
+      "fast16"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.3233/978-1-60750-060-5-262",
+        "relation": "continues",
+        "resource_type": "publication-conferencepaper",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.19739954",
+        "relation": "isNewVersionOf",
+        "resource_type": "publication-preprint",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.20010246",
+        "relation": "cites",
+        "resource_type": "publication-preprint",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://chokmah.me/research/volt-typhoon-as-operational-realization-of-the-nth-order-ble-19739954/",
+        "relation": "isDocumentedBy",
+        "resource_type": "publication-other",
+        "scheme": "url"
+      }
+    ],
+    "dates": [
+      {
+        "type": "available",
+        "description": "v2.0.2 deposit. Supersedes 10.5281/zenodo.19739954 (v2.0.1, 2026-04-24) under concept 10.5281/zenodo.19664747."
+      }
+    ],
+    "version": "2.0.2",
+    "references": [
+      "Bilar, D. (2009). On nth Order Attacks. In Responses to Cyber Terrorism, NATO Science for Peace and Security Series E, vol. 34. CCDCOE / IOS Press. DOI: 10.3233/978-1-60750-060-5-262",
+      "CISA, FBI, NSA, and Five Eyes partners (7 February 2024). PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure. Joint Cybersecurity Advisory AA24-038A. https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a",
+      "Wray, C. (31 January 2024). Director Wray's Opening Statement to the House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party. Remarks as prepared for delivery. Federal Bureau of Investigation. https://www.fbi.gov/news/speeches-and-testimony/director-wrays-opening-statement-to-the-house-select-committee-on-the-chinese-communist-party",
+      "U.S. Department of Justice (31 January 2024). U.S. Government Disrupts Botnet People's Republic of China Used to Conceal Hacking of Critical Infrastructure. Office of Public Affairs press release. https://www.justice.gov/opa/pr/us-government-disrupts-botnet-peoples-republic-china-used-conceal-hacking-critical",
+      "Shugart, T., and Walton, T. A. (15 January 2025). The United States Can't Afford to Not Harden its Air Bases. War on the Rocks. https://warontherocks.com/the-united-states-cant-afford-to-not-harden-its-air-bases/",
+      "Rogoway, T., and Trevithick, J. (12 June 2024). Does The U.S. Need To Be Building Hardened Aircraft Shelters For Its Combat Aircraft? The War Zone. https://www.twz.com/news-features/does-the-u-s-need-to-be-building-hardened-aircraft-shelters-for-its-combat-aircraft",
+      "Roza, D. (11 December 2024). Air Force Reveals New Plan to Revamp Its Failing Infrastructure. Air & Space Forces Magazine. https://www.airandspaceforces.com/air-force-installation-infrastructure-plan/",
+      "Black Lotus Labs, Lumen Technologies. Silent Train: uncovering Volt Typhoon's operational framework for zero-day exploitation and strategic access. https://www.lumen.com/blog/en-us/silent-train-volt-typhoon-operational-framework. Public summary: Zeljka Zorz, Help Net Security, 29 October 2026. https://www.helpnetsecurity.com/2026/10/29/volt-typhoon-silent-train-relay-network/",
+      "NSA, CISA, FBI, and co-sealing partners (27 August 2025; updated 3 September 2025). Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage System. Joint Cybersecurity Advisory AA25-239A. The authoring agencies do not adopt a commercial name. https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a",
+      "Bilar, D. Y. (3 May 2026). fast16 as a Second-Order Subversion Attack. Zenodo. DOI: 10.5281/zenodo.20010246. Concept 10.5281/zenodo.19901496.",
+      "Kamluk, V., and Guerrero-Saade, J. A. (23 April 2026; updated 7 May 2026). fast16: Mystery Shadow Brokers Reference Reveals High-Precision Software Sabotage 5 Years Before Stuxnet. SentinelLABS. https://www.sentinelone.com/labs/fast16-mystery-shadowbrokers-reference-reveals-high-precision-software-sabotage-5-years-before-stuxnet/",
+      "Symantec Threat Hunter Team (16 May 2026). Fast16: Pre-Stuxnet Sabotage Tool Was Built to Subvert Nuclear Weapons Simulations. https://www.security.com/threat-intelligence/fast16-nuclear-sabotage",
+      "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party (8 May 2024). Letter to the Secretary of the Air Force and the Secretary of the Navy. https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/5.8.2024%20-%20Letter%20to%20Air%20Force%20and%20Navy.pdf"
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "19664747"
+          }
+        }
+      ]
+    },
+    "notes": "<p><strong>Audience.</strong> Operators of critical-infrastructure defense, readers of PLA doctrine and Highly Optimized Tolerance, and decision makers looking at Pacific posture and hardened shelters.</p><p><strong>For the operator.</strong> AA24-038A describes access held on the IT networks that sustain operational technology, for a disruption that has not been carried out, by means that stay inside assumptions defenders already optimized for. Endpoint living-off-the-land is the early-2024 record. Later public reporting, in Section 4, covers management and SD-WAN control planes. Silent Train is four confirmed zero-day campaigns plus Quest KACE held at moderate confidence. Do not treat Volt Typhoon as ordinary espionage, and do not treat the campaign as proof of measured economic exhaustion.</p><p><strong>For the doctrine reader.</strong> The 2009 chapter named ancillary-system instability as the goal. v2.0.2 keeps that structural parallel and cuts the sentence that the bleeding prediction has been empirically realized. The <em>shashoujian</em> sentence is limited to a shared preference for ancillary targets. A Taiwan-contingency logistics reading is the rival, and the paper says what nth-order adds: layer, unused option, and assumption violation. fast16 poisons design-validation math. Volt Typhoon sits in operational IT. They are not one campaign.</p><p><strong>For the decision maker.</strong> The shelter comparison is a structural parallel between acquisition politics and intrusion tradecraft. It is not one mechanism. January 2025 is the source for $289 million authorized for hardened aircraft shelters at Andersen, an Air Force non-request, and uncertainty about appropriation, plus the 1,000 nautical mile shelter frame. The May 2024 letter is a separate, preliminary count. A check through 23 December 2026 did not find a primary source that the Andersen authorization had been released.</p><p><strong>Citation and scope.</strong> Concept DOI 10.5281/zenodo.19664747 is the latest PDF. v2.0.1, 10.5281/zenodo.19739954 (24 April 2026), is superseded for that role and stays citable. No OSF record is attached. The GitHub tree is private and is not listed as a public supplement. Communities: none.</p>",
+    "method": "<p><strong>AI Utilization Statement</strong></p><p>The 24 April 2026 text (v2.0.1) was prepared with two AI systems. Kimi 2.5 Thinking (Moonshot AI) was used with the author's Temporal Crucible toolkit as a first-pass assessment of the 2009 nth-order framework. Claude (Anthropic, Opus 4.7) served as an editorial and structural interlocutor: reviewing the draft against the 2009 source chapter and the 2024 public-record documents, flagging unsupported claims, catching a timescale error in the Guam comparison, and checking dates and figures against primary sources.</p><p>Grok drafted the v2.0.2 revisions in Sections 1, 2.1, 2.2, 2.3, 3, 4, 4.1, 4.2, and 5, including the Section 1 limit on the shashoujian reading, the Silent Train zero-day split, the shelter counts, the header, the inline LaTeX density, and the Hebrew date taken from Hebcal for 23 December 2026 (13 Tevet 5787). Grok checked the public sources for references 3, 5, and 8 to 13. Quotations carried forward from the 24 April 2026 text were not rewritten.</p><p>Substantive claims, cuts, and the decision to publish this version were the author's. No AI system is a co-author.</p>"
+  },
+  "title": "Volt Typhoon as Operational Realization of the nth-Order Bleeding Thesis",
+  "links": {
+    "self": "https://zenodo.org/api/records/25577545",
+    "self_html": "https://zenodo.org/records/25577545",
+    "preview_html": "https://zenodo.org/records/25577545?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.25577545",
+    "self_doi": "https://doi.org/10.5281/zenodo.25577545",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.25577545",
+    "reserve_doi": "https://zenodo.org/api/records/25577545/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/19664747",
+    "parent_html": "https://zenodo.org/records/19664747",
+    "parent_doi": "https://doi.org/10.5281/zenodo.19664747",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19664747",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:25577545/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:25577545/sequence/default",
+    "files": "https://zenodo.org/api/records/25577545/files",
+    "media_files": "https://zenodo.org/api/records/25577545/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:25577545:dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:25577545:dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:25577545:dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:25577545:dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:25577545:dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:25577545:dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/25577545/versions/latest",
+    "latest_html": "https://zenodo.org/records/25577545/latest",
+    "versions": "https://zenodo.org/api/records/25577545/versions",
+    "draft": "https://zenodo.org/api/records/25577545/draft",
+    "access_links": "https://zenodo.org/api/records/25577545/access/links",
+    "access_grants": "https://zenodo.org/api/records/25577545/access/grants",
+    "access_users": "https://zenodo.org/api/records/25577545/access/users",
+    "access_request": "https://zenodo.org/api/records/25577545/access/request",
+    "access": "https://zenodo.org/api/records/25577545/access",
+    "communities": "https://zenodo.org/api/records/25577545/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/25577545/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/25577545/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/25577545/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/25577545/quota-increase",
+    "requests": "https://zenodo.org/api/records/25577545/requests"
+  },
+  "updated": "2026-12-23T18:33:44.593243+00:00",
+  "recid": "25577545",
+  "revision": 3,
+  "files": [
+    {
+      "id": "9d36afeb-7bea-4bac-b027-f2dc053ac075",
+      "key": "dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf",
+      "size": 155637,
+      "checksum": "md5:83f2305e3f06101df88b0fcf8e62eddf",
+      "links": {
+        "self": "https://zenodo.org/api/records/25577545/files/dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1552430"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 85,
+    "unique_downloads": 78,
+    "views": 123,
+    "unique_views": 89,
+    "version_downloads": 0,
+    "version_unique_downloads": 0,
+    "version_unique_views": 0,
+    "version_views": 0
+  },
+  "state": "done",
+  "submitted": true
+}
