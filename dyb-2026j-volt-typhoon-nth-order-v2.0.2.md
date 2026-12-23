@@ -6,6 +6,8 @@ by **Daniyel Yaacov Bilar**, Chokmah LLC, chokmah-dyb@pm.me
 
 <p class="hebrew-date" dir="rtl" lang="he">ג׳ אִייָר תשפ״ו</p>
 
+(version of record date)
+
 Draft v2.0.2, 23 December 2026. Not deposited. The version of record remains https://doi.org/10.5281/zenodo.19739954 (24 April 2026).
 
 
@@ -79,7 +81,7 @@ A separate joint advisory, AA25-239A (27 August 2025, updated 3 September 2025),
 
 ### 4.2 fast16, an earlier layer
 
-The pattern in this note does not start with Volt Typhoon. In a companion paper, this author read `fast16` as a second-order subversion attack: a 2005-era framework, disclosed by SentinelLABS on 23 April 2026, that alters results inside software rather than breaking the hardware the software is meant to speak for [10], [11]. On 16 May 2026, Symantec's Threat Hunter Team reported that the hook engine acts on high-explosive simulations inside LS-DYNA and AUTODYN, and that it checks the density of the material being simulated, acting when that value passes 30 g/cm3, a threshold Symantec identifies with shock compression in an implosion device [12].
+The pattern in this note does not start with Volt Typhoon. In a companion paper, this author read `fast16` as a second-order subversion attack: a 2005-era framework, disclosed by SentinelLABS on 23 April 2026, that alters results inside software rather than breaking the hardware the software is meant to speak for [10], [11]. On 16 May 2026, Symantec's Threat Hunter Team reported that the hook engine acts on high-explosive simulations inside LS-DYNA and AUTODYN, and that it checks the density of the material being simulated, acting when that value passes $30\ \text{g/cm}^3$, a threshold Symantec identifies with shock compression in an implosion device [12].
 
 Set beside Volt Typhoon, the two cases share a structure and differ in layer. `fast16` changes outputs in the tools used to judge a design before a system is built. Volt Typhoon holds access on the IT that sustains operational technology after the systems are in service. In both, a defender baseline is treated as trustworthy: solver math in one case, ordinary administrative tools and, after 2024, management planes in the other. The comparison is structural. It is not a claim that one campaign ran the other.
 
