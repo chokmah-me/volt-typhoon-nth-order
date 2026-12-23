@@ -61,4 +61,4 @@ notes:
   - "Cites fast16, DOI 10.5281/zenodo.20010246."
   - "Catalog landing is isDocumentedBy https://chokmah.me/research/volt-typhoon-as-operational-realization-of-the-nth-order-ble-19739954/"
   - "Language eng. Access open. Resource type publication/preprint. Zenodo file dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf, 155637 bytes, md5 83f2305e3f06101df88b0fcf8e62eddf."
-  - "No OSF identifier. The GitHub repository is private and is not a public supplement."
+  - "No OSF identifier. Public source repository: https://github.com/chokmah-me/volt-typhoon-nth-order (Zenodo relation isSupplementedBy). GitHub release v2.0.2."

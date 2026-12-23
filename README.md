@@ -24,6 +24,7 @@ Keywords: n-th order attacks, nth-order bleeding, Volt Typhoon, PRC cyber operat
 |---|---|
 | `dyb-2026j-volt-typhoon-nth-order-v2.md` | Markdown matching the 24 April 2026 deposit |
 | `dyb-2026j-volt-typhoon-nth-order-v2.0.2.md` | Markdown for the 23 December 2026 deposit |
+| `dyb-2026j-volt-typhoon-nth-order-v2.0.2.pdf` | PDF deposited as Zenodo 25577545 |
 | `zenodo-v2.0.2-metadata.json` | Metadata payload sent for record 25577545 |
 | `zenodo-v2.0.2-published.json` | Records-API snapshot after publish |
 | `zenodo-v2.0.1-metadata.json` | Snapshot of Zenodo record 19739954, including deposited typos |
@@ -31,4 +32,4 @@ Keywords: n-th order attacks, nth-order bleeding, Volt Typhoon, PRC cyber operat
 | `CITATION.cff` | Citation for v2.0.2 |
 | `CHANGELOG.md` | Version notes |
 
-The Zenodo record has no community membership. OSF `autqy` is not a related identifier. The deposit PUT sent `dates[0].start` as 2026-12-23. The records API and the deposit GET omit that start, as they did for v2.0.1. `imprint_publisher` is Zenodo on the deposit. The records-API snapshot does not echo it. The GitHub repository is private and is not listed as a public supplement.
+The Zenodo record has no community membership. OSF `autqy` is not a related identifier. The deposit PUT sends `dates[0].start` as 2026-12-23. The records API and the deposit GET omit that start. `imprint_publisher` is Zenodo on the deposit. The records-API snapshot does not echo it. The GitHub repository is public and is an `isSupplementedBy` link on the record. Release: [v2.0.2](https://github.com/chokmah-me/volt-typhoon-nth-order/releases/tag/v2.0.2).
