@@ -4,9 +4,7 @@
 
 by **Daniyel Yaacov Bilar**, Chokmah LLC, chokmah-dyb@pm.me  
 
-<p class="hebrew-date" dir="rtl" lang="he">ג׳ אִייָר תשפ״ו</p>
-
-(version of record date)
+<p class="hebrew-date" dir="rtl" lang="he">י״ג בְּטֵבֵת תשפ״ז</p>
 
 Draft v2.0.2, 23 December 2026. Not deposited. The version of record remains https://doi.org/10.5281/zenodo.19739954 (24 April 2026).
 
